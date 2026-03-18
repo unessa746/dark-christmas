@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Dark Christmas</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 20px;
+      background: #0b0b0b;
+      color: #e6e6e6;
+      font-family: Arial, sans-serif;
+    }
+
+    .text {
+      font-size: 18px;
+      margin-bottom: 30px;
+      line-height: 1.5;
+    }
+
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 15px;
+      margin-bottom: 10px;
+      background: #1a1a1a;
+      border: none;
+      color: white;
+      font-size: 16px;
+      border-radius: 10px;
+    }
+
+    .btn:hover {
+      background: #333;
+    }
+  </style>
+</head>
+<body>
+
+<div class="text" id="story">
+Ты стоишь у окна.  
+Снег падает слишком тихо.  
+Что-то не так.
+</div>
+
+<button class="btn" onclick="next()">Обернуться</button>
+
+<script>
+function next() {
+  document.getElementById("story").innerText =
+  "Ты оборачиваешься... но в комнате никого нет.\n\nИли тебе так кажется?";
+}
+</script>
+
+</body>
+</html>
